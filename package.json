@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "discord.js": "^14.28.1",
-    "googleapis": "^188.0.0"
+    "googleapis": "^190.0.0"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
