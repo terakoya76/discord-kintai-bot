@@ -88,6 +88,7 @@ interface SheetRow {
 Tests use vitest with mocked Google APIs. Test file naming: `*.test.ts` in `src/`.
 
 The spreadsheet state transformation functions are pure and testable:
+
 - `startWorkRow()`, `suspendWorkRow()`, `resumeWorkRow()`, `endWorkRow()` - immutable state transitions
 - `deriveState()` - derives WorkState from row data
 

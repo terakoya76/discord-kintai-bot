@@ -59,6 +59,7 @@ stateDiagram-v2
 ## Systemd
 
 setup stable node
+
 ```bash
 $ sudo apt install -y nodejs npm
 $ sudo npm install n -g
@@ -69,6 +70,7 @@ $ node -v
 ```
 
 setup discord-kintai-bot service
+
 ```bash
 $ git clone git@github.com:terakoya76/discord-kintai-bot.git
 $ cd discord-kintai-bot
