@@ -21,7 +21,7 @@
     "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",
     "typescript": "^7.0.2",
-    "vite": "~7.3.7",
+    "vite": "~7.3.8",
     "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@12.29.0",
