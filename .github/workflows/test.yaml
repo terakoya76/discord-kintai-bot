@@ -16,7 +16,10 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
+      # Only the tools this job runs; actionlint in mise.toml is for action_lint.yaml.
       - uses: jdx/mise-action@v5.3.0
+        with:
+          install_args: node pnpm
 
       # mise-action caches only the toolchain, so the pnpm store needs its own cache.
       - name: locate pnpm store
